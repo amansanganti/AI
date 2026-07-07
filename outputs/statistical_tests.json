@@ -1,0 +1,21 @@
+{
+  "t_test_fear_vs_greed": {
+    "null_hypothesis": "Average trade PnL is equal in fear and greed regimes.",
+    "alternative_hypothesis": "Average trade PnL differs between fear and greed regimes.",
+    "statistic": -0.9875081966653351,
+    "p_value": 0.32339495608435986
+  },
+  "mann_whitney_fear_vs_greed": {
+    "null_hypothesis": "The trade PnL distributions are identical in fear and greed regimes.",
+    "alternative_hypothesis": "The trade PnL distributions differ between fear and greed regimes.",
+    "statistic": 3725766115.0,
+    "p_value": 0.0009540068051976516
+  },
+  "chi_square_sentiment_vs_win": {
+    "null_hypothesis": "Trade outcome is independent of market sentiment.",
+    "alternative_hypothesis": "Trade outcome depends on market sentiment.",
+    "statistic": 830.577596325396,
+    "p_value": 2.804293000846036e-177,
+    "degrees_of_freedom": 5
+  }
+}

@@ -1,0 +1,21 @@
+feature,importance
+cat__coin_@107,0.060528148
+cat__sentiment_classification_Extreme Fear,0.03677216
+cat__coin_MELANIA,0.03642612
+cat__coin_VINE,0.03506342
+cat__coin_PURR/USDC,0.030279204
+cat__coin_PENDLE,0.03004716
+cat__coin_HYPE,0.027966188
+cat__coin_XRP,0.027858365
+cat__coin_kPEPE,0.027790299
+cat__coin_ONDO,0.02768249
+cat__coin_WLD,0.026031064
+cat__coin_FTT,0.023487933
+cat__side_BUY,0.023143416
+cat__coin_FARTCOIN,0.02242015
+cat__coin_ETH,0.021077467
+cat__coin_SUI,0.019981394
+cat__sentiment_classification_Fear,0.018730257
+num__execution_price,0.017874649
+bool__crossed,0.014725808
+cat__side_SELL,0.014602936

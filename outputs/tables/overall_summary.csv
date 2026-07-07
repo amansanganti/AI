@@ -1,0 +1,15 @@
+metric,value
+Number of trades,211224.0
+Unique traders,32.0
+Unique coins,246.0
+Average PnL,48.74900079269401
+Median PnL,0.0
+Total Profit,13245745.873496
+Total Loss,-2948786.93006
+Net PnL,10296958.943436
+Win Rate,0.4112648183918494
+Loss Rate,0.0830350717721471
+Break-even Rate,0.5057001098360034
+Average Trade Size USD,5639.451210373822
+Profit Factor,4.491930474348136
+Sharpe-like Ratio,0.05303619035148682

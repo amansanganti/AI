@@ -1,0 +1,21 @@
+feature,importance
+cat__side_SELL,0.22706850404389484
+cat__side_BUY,0.1954677600690223
+num__execution_price,0.1053712767582442
+num__sentiment_value,0.048404869366379805
+num__fee,0.04293622243826406
+cat__coin_@107,0.040783933325131035
+num__day,0.03495815921362114
+num__hour,0.029329258160947478
+num__size_tokens,0.024573897979538736
+bool__crossed,0.019647322344791565
+cat__coin_HYPE,0.01652457459395584
+cat__coin_MELANIA,0.014400215244449916
+num__size_usd,0.012653458270239096
+cat__weekday_Tuesday,0.011582660372146234
+cat__sentiment_classification_Fear,0.011203934185507622
+cat__coin_ETH,0.010554486073660488
+cat__sentiment_classification_Greed,0.00897825968548509
+cat__weekday_Wednesday,0.007616882492727874
+cat__weekday_Sunday,0.007478516288580804
+cat__sentiment_classification_Extreme Greed,0.00738695423458223
